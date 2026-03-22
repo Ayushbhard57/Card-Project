@@ -1,0 +1,8 @@
+/* Ensure card and icon are visible in dark mode */
+.card {
+	background-color: #222 !important;
+}
+
+.card button svg {
+	color: #ffd700;
+}
